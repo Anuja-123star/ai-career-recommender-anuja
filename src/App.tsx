@@ -402,4 +402,3 @@ export default function App() {
   );
 }
 
-And the index.css:
